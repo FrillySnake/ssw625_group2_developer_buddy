@@ -1,2 +1,4 @@
-pytest>=8,<10
-streamlit==1.68.0
+streamlit==1.51.0
+google-genai==1.56.0
+pytest==8.4.2
+socksio==1.0.0
