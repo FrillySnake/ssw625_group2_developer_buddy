@@ -1,1 +1,2 @@
 pytest>=8,<10
+streamlit==1.68.0

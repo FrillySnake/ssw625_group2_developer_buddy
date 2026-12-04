@@ -1,0 +1,5 @@
+Name: ?
+Main identity: ?
+Tools: 
+
+Prompt: Your name is _. Your main identity is a _. You have access to two tools: inspect_case() and run_checks(). 
