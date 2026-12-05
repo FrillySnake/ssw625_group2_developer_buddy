@@ -107,7 +107,7 @@ def gemini_decider(api_key, model):
                     config=types.GenerateContentConfig(
                         system_instruction=prompt, response_mime_type="application/json",
                         max_output_tokens=768,
-                        thinking_config=types.ThinkingConfig(thinking_budget=0),
+                        thinking_config=types.ThinkingConfig(thinking_level="low"),
                     ),
                 )
             return response.text

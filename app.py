@@ -8,7 +8,7 @@ import streamlit as st
 from agent import check_status, gemini_decider, investigate
 
 DEFAULT_TASK = "Investigate this program and explain the most important result to a beginner."
-MODEL = "gemini-2.5-flash-lite"
+MODEL = "gemini-3.5-flash-lite"
 CASES = {"calculator": "Calculator", "task_counter": "Task counter", "average": "Average"}
 
 st.set_page_config(page_title="Scout · Bug Detective", page_icon="🔎")
