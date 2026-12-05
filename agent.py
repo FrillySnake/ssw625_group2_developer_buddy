@@ -114,7 +114,7 @@ def gemini_decider(api_key, model):
         except errors.APIError as exc:
             if exc.code == 429:
                 raise ModelUnavailable("The model quota was reached. Try later or open the saved replay.") from None
-            raise ModelUnavailable("The model service rejected the request or is unavailable. Try the saved replay.") from None
+            raise ModelUnavailable(f"The model service rejected the request or is unavailable. Try the saved replay. Error: {exc.code}, message: {exc.message}") from exc
         except (httpx.TransportError, TimeoutError):
             raise ModelUnavailable("The model service could not be reached or timed out. Try the saved replay.") from None
 
